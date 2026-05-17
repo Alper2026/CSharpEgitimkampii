@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="01_MainSubjects/01_MainSubjects.csproj" Id="8350c79f-8960-412a-93f9-9249f2b47f3d" />
+  <Project Path="02_variables/02_variables.csproj" Id="78c4d152-444a-4451-b664-222de0c97bb3" />
+  <Project Path="03_MakingDecision/03_MakingDecision.csproj" Id="0d4aed7e-0977-4c35-8289-0e3ccdd353a1" />
+  <Project Path="04_Loops/04_Loops.csproj" Id="81fa76c5-af7d-4880-a578-dcdce0d3339b" />
+</Solution>
